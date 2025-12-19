@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    background-color: #050505;
+    color: #0ff;
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    background-image: 
+        linear-gradient(rgba(0, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.game-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #0ff;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2), inset 0 0 20px rgba(0, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+h1 {
+    margin: 0 0 20px 0;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+    letter-spacing: 3px;
+}
+
+.ui-panel {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.label {
+    font-size: 0.7em;
+    color: #888;
+}
+
+.value {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-shadow: 0 0 5px #0ff;
+}
+
+canvas {
+    border: 1px solid #333;
+    background-color: #000;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.1);
+}
+
+.controls-hint {
+    margin-top: 15px;
+    font-size: 0.8em;
+    color: #666;
+}
+
+#restartBtn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 15px 30px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2em;
+    background: transparent;
+    color: #f00;
+    border: 2px solid #f00;
+    cursor: pointer;
+    text-shadow: 0 0 5px #f00;
+    box-shadow: 0 0 10px #f00, inset 0 0 10px #f00;
+    transition: all 0.3s;
+    z-index: 10;
+}
+
+#restartBtn:hover {
+    background: rgba(255, 0, 0, 0.1);
+    box-shadow: 0 0 20px #f00, inset 0 0 20px #f00;
+}

@@ -1,0 +1,9 @@
+# Ignore system files
+Thumbs.db
+.DS_Store
+
+# Ignore logs
+*.log
+
+# Do NOT ignore .kiro directory (Required for Kiro Challenge)
+!/.kiro/
