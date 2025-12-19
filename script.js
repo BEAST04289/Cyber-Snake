@@ -103,6 +103,9 @@ class Game {
         
         this.lastRenderTime = currentTime;
 
+        // Skip update if snake is not moving
+        if (this.velocity.x === 0 && this.velocity.y === 0) return;
+
         // Move Snake
         const head = {x: this.snake[0].x + this.velocity.x, y: this.snake[0].y + this.velocity.y};
 
